@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@types/monk": "^6.0.0",
-    "body-parser": "~1.15.2",
+    "body-parser": "~1.20.6",
     "cookie-parser": "~1.4.3",
     "debug": "~2.2.0",
     "express": "~4.14.0",
